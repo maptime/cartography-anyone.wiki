@@ -10,3 +10,4 @@ We don't have to reinvent the north arrow. There are tons of cartographic resour
 - [DUSPviz](http://duspviz.mit.edu/) (via Mike from Maptime Boston!)
 - [TypeBrewer](http://www.typebrewer.org/) (which is maybe outdated / too reliant on closed fonts for a Maptime tutorial, but best practices section is maybe useful here)
 - Tufte (targeted articles not yet curated)
+- Axis Maps' [Thematic Cartography Guide](http://axismaps.github.io/thematic-cartography/)
